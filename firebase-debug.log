@@ -1,0 +1,12 @@
+[debug] [2026-02-17T08:01:33.763Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-17T08:01:33.764Z] > authorizing via signed-in user (bodbijlsjoerd@gmail.com)
+[debug] [2026-02-17T08:01:33.770Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-17T08:01:33.770Z] > authorizing via signed-in user (bodbijlsjoerd@gmail.com)
+[debug] [2026-02-17T08:01:33.813Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-17T08:01:33.813Z] > authorizing via signed-in user (bodbijlsjoerd@gmail.com)
+[debug] [2026-02-17T08:01:33.814Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-17T08:01:33.814Z] > authorizing via signed-in user (bodbijlsjoerd@gmail.com)
+[debug] [2026-02-17T08:01:33.827Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-17T08:01:33.827Z] > authorizing via signed-in user (bodbijlsjoerd@gmail.com)
+[debug] [2026-02-17T08:01:33.827Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-17T08:01:33.827Z] > authorizing via signed-in user (bodbijlsjoerd@gmail.com)
